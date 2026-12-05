@@ -1,110 +1,233 @@
-# 🐍 Python Tutorial — Fast Revision Notes
+<div align="center">
 
-> Python core, built-in modules, aur DSA ke **quick-revision notes**: har file ek runnable `.py` hai jisme definitions, comments aur examples hain.
-> Language: **Hinglish** (Hindi + English), taaki concepts jaldi samajh aayein aur yaad rahein.
+# 🐍 Python — Fast Revision Notes & Code Examples
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Topics](https://img.shields.io/badge/Topics-40%2B-brightgreen)
-![Status](https://img.shields.io/badge/Status-Active-success)
+### A complete, structured, and deeply-commented guide to Python — from basics to built-in modules, advanced concepts and DSA
 
----
+![Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
+![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-orange?style=for-the-badge)
+![Files](https://img.shields.io/badge/Topics-38-blueviolet?style=for-the-badge)
 
-## 📌 Ye repo kisliye hai?
-
-- Interview / exam se pehle **fast revision**
-- Python basics se le kar **advanced topics** (decorators, generators, async, multithreading) tak
-- Built-in modules (`collections`, `itertools`, `functools`, `heapq`, `bisect`, `re` ...) ka practical use
-- **DSA in Python**: Arrays, Linked List, Stack, Queue, Trees, Graphs, Heap, Hashing, Bit Manipulation
+</div>
 
 ---
 
-## 📚 Table of Contents
+## 📖 About This Repository
 
-### 1️⃣ Python Basics
-| # | Topic | File |
-|---|-------|------|
-| 01 | Introduction, `input()` / `print()` | [01_Introduction.py](01_Introduction.py) |
-| 02 | Strings | [02_String.py](02_String.py) |
-| 03 | Functions | [03_Functions.py](03_Functions.py) |
-| 04 | List | [04_List.py](04_List.py) |
-| 05 | Tuple | [05_Tuple.py](05_Tuple.py) |
-| 06 | Set | [06_Set.py](06_Set.py) |
-| 07 | Dictionary | [07_Dictionary.py](07_Dictionary.py) |
-| — | Exception Handling | [Exception_Handling.py](Exception_Handling.py) |
-| — | File Handling | [File_Handling.py](File_Handling.py) |
+This repository is a **topic-wise, deeply-commented collection of Python notes**, built for **fast revision** while learning Python from scratch to advanced level. Every file focuses on **one core topic**, explained with:
 
-### 2️⃣ Built-in Modules
-| # | Module | File |
-|---|--------|------|
-| 08 | `math` | [08_MathModule.py](08_MathModule.py) |
-| 09 | `random` | [09_RandomModule.py](09_RandomModule.py) |
-| 11 | `pathlib` | [11_PathlibModule.py](11_PathlibModule.py) |
-| 12 | `collections` | [12_CollectionModule.py](12_CollectionModule.py) |
-| 13 | `heapq` | [13_HeapqModule.py](13_HeapqModule.py) |
-| 14 | `queue` | [14_QueueModule.py](14_QueueModule.py) |
-| 15 | `bisect` | [15_BisectModule.py](15_BisectModule.py) |
-| 16 | `itertools` | [16_ItertoolsModule.py](16_ItertoolsModule.py) |
-| 17 | `functools` | [17_FunctoolsModule.py](17_FunctoolsModule.py) |
-| — | `operator` | [OperatorModule.py](OperatorModule.py) |
-| — | `re` (Regular Expressions) | [ReGexModule.py](ReGexModule.py) |
-| — | `dataclasses` | [DataclassesModule.py](DataclassesModule.py) |
+- 📘 Clear definitions
+- 💡 Simple explanations in **Hinglish** (Hindi + English)
+- ⚙️ Clean, runnable code examples
+- 🎯 Interview-focused key points & questions
 
-### 3️⃣ Advanced Python
-| # | Topic | File |
-|---|-------|------|
-| 18 | Generators & Iterators | [18_GeneratorsIterators.py](18_GeneratorsIterators.py) |
-| 19 | Decorators | [19_Decorators.py](19_Decorators.py) |
-| 23 | Type Hints & `typing` | [23_TypeHintsTyping.py](23_TypeHintsTyping.py) |
-| — | Context Managers | [ContextManagers.py](ContextManagers.py) |
-| — | Async / Await | [AsyncAwait.py](AsyncAwait.py) |
-| — | Multithreading & Multiprocessing | [MultithreadingMultiprocessing.py](MultithreadingMultiprocessing.py) |
-
-### 4️⃣ DSA in Python
-| # | Topic | File |
-|---|-------|------|
-| 10 | Sorting Algorithms | [10_Sorting.py](10_Sorting.py) |
-| 24 | Array | [24_Array.py](24_Array.py) |
-| 25 | Linked List | [25_LinkedList.py](25_LinkedList.py) |
-| 26 | Stack | [26_Stack.py](26_Stack.py) |
-| 27 | Queue | [27_Queue.py](27_Queue.py) |
-| 28 | Recursion & Backtracking | [28_RecursionBacktracking.py](28_RecursionBacktracking.py) |
-| 29 | Hashing | [29_Hashing.py](29_Hashing.py) |
-| 30 | Trees | [30_Trees.py](30_Trees.py) |
-| 31 | Graphs | [31_Graphs.py](31_Graphs.py) |
-| 32 | Heap | [32_Heap.py](32_Heap.py) |
-| 33 | Bit Manipulation | [33_BitManipulation.py](33_BitManipulation.py) |
+Whether you're **starting out with Python** or **revising before an interview**, these notes are designed to give you both **conceptual clarity** and **practical code** in one place.
 
 ---
 
-## 🚀 Kaise use karein?
+## 🗂️ Repository Structure
 
-```bash
-git clone https://github.com/mr-ankit-singh/Python-Tutorial.git
-cd Python-Tutorial
-python 02_String.py
-```
-
-> Koi external library nahi chahiye: sab kuch Python ke **standard library** se hai (Python 3.10+ recommended).
-
----
-
-## 🧭 Suggested Revision Order
+One file = one topic. Files are numbered in **learning order** (01 → 38).
 
 ```
-Basics (01–07) → Exceptions & Files → Modules (08–17) → Advanced (18, 19, 23, Context Managers, Async, Threads) → DSA (10, 24–33)
+📦 Python-Tutorial
+ ┃
+ ┣ 🟢 PYTHON BASICS
+ ┣ 📜 01_Introduction.py                  → print(), input(), variables, data types
+ ┣ 📜 02_String.py                        → Immutable strings, slicing, methods, formatting
+ ┣ 📜 03_Functions.py                     → def, arguments, *args/**kwargs, lambda, scope
+ ┣ 📜 04_List.py                          → Mutable ordered collection, methods, comprehension
+ ┣ 📜 05_Tuple.py                         → Immutable ordered collection, packing/unpacking
+ ┣ 📜 06_Set.py                           → Unique elements, set operations
+ ┣ 📜 07_Dictionary.py                    → Key-value pairs, methods, comprehension
+ ┣ 📜 08_ExceptionHandling.py             → try/except/else/finally, raise, custom exceptions
+ ┣ 📜 09_FileHandling.py                  → open(), modes, read/write, with statement
+ ┃
+ ┣ 🟡 BUILT-IN MODULES
+ ┣ 📜 10_MathModule.py                    → sqrt, ceil, floor, gcd, factorial, log, constants
+ ┣ 📜 11_RandomModule.py                  → randint, choice, shuffle, sample, seed
+ ┣ 📜 12_PathlibModule.py                 → Path objects, files & directories
+ ┣ 📜 13_CollectionModule.py              → Counter, defaultdict, deque, namedtuple, OrderedDict
+ ┣ 📜 14_HeapqModule.py                   → Min-heap, heappush/heappop, nlargest/nsmallest
+ ┣ 📜 15_QueueModule.py                   → Thread-safe Queue, LifoQueue, PriorityQueue
+ ┣ 📜 16_BisectModule.py                  → Binary search on sorted lists, insort
+ ┣ 📜 17_ItertoolsModule.py               → count, cycle, chain, product, permutations, groupby
+ ┣ 📜 18_FunctoolsModule.py               → reduce, partial, lru_cache, wraps
+ ┣ 📜 19_OperatorModule.py                → Function versions of operators, itemgetter, attrgetter
+ ┣ 📜 20_RegexModule.py                   → re: match, search, findall, sub, groups
+ ┣ 📜 21_DataclassesModule.py             → @dataclass, field, frozen, ordering
+ ┃
+ ┣ 🟠 ADVANCED PYTHON
+ ┣ 📜 22_GeneratorsIterators.py           → Iterator protocol, yield, generator expressions
+ ┣ 📜 23_Decorators.py                    → Function/class decorators, decorators with args
+ ┣ 📜 24_ContextManagers.py               → with, __enter__/__exit__, contextlib
+ ┣ 📜 25_TypeHintsTyping.py               → Type hints, typing module, generics
+ ┣ 📜 26_MultithreadingMultiprocessing.py → Process vs thread, GIL, threading, multiprocessing
+ ┣ 📜 27_AsyncAwait.py                    → Event loop, coroutines, async/await, asyncio
+ ┃
+ ┣ 🔴 DSA IN PYTHON
+ ┣ 📜 28_Array.py                         → Arrays, operations, important questions
+ ┣ 📜 29_LinkedList.py                    → Singly/doubly linked list, implementation
+ ┣ 📜 30_Stack.py                         → LIFO, implementation, use cases
+ ┣ 📜 31_Queue.py                         → FIFO, circular queue, deque
+ ┣ 📜 32_RecursionBacktracking.py         → Recursion patterns, backtracking problems
+ ┣ 📜 33_Sorting.py                       → Brute force vs optimized sorting algorithms
+ ┣ 📜 34_Hashing.py                       → Hash functions, collision handling
+ ┣ 📜 35_Trees.py                         → Binary tree, BST, traversals
+ ┣ 📜 36_Graphs.py                        → Representations, BFS, DFS, algorithms
+ ┣ 📜 37_Heap.py                          → Min/Max heap, heapify, heap sort
+ ┣ 📜 38_BitManipulation.py               → Bitwise operators, tricks
+ ┃
+ ┗ 📜 README.md                           → You are here 📍
 ```
 
 ---
 
-## 🤝 Related Repos
+## 📌 Topics Covered
 
-- [Python-Design-Patterns](https://github.com/mr-ankit-singh/Python-Design-Patterns): SOLID, design principles aur 35+ design patterns, Python mein
-- [Python-OOPs](https://github.com/mr-ankit-singh/Python-OOPs)
+<table>
+<tr>
+<td valign="top">
+
+### 🟢 Python Basics
+- ✅ Input / Output, Variables
+- ✅ Strings
+- ✅ Functions
+- ✅ List, Tuple, Set, Dictionary
+- ✅ Exception Handling
+- ✅ File Handling
+
+</td>
+<td valign="top">
+
+### 🟡 Built-in Modules
+- ✅ `math`, `random`, `pathlib`
+- ✅ `collections`
+- ✅ `heapq`, `queue`, `bisect`
+- ✅ `itertools`, `functools`, `operator`
+- ✅ `re` (Regular Expressions)
+- ✅ `dataclasses`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🟠 Advanced Python
+- ✅ Generators & Iterators
+- ✅ Decorators
+- ✅ Context Managers
+- ✅ Type Hints & `typing`
+- ✅ Multithreading & Multiprocessing
+- ✅ Async / Await
+
+</td>
+<td valign="top">
+
+### 🔴 DSA in Python
+- ✅ Array, Linked List
+- ✅ Stack, Queue
+- ✅ Recursion & Backtracking
+- ✅ Sorting Algorithms
+- ✅ Hashing, Trees, Graphs, Heap
+- ✅ Bit Manipulation
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 👤 Author
+## 🎯 Why This Repository?
 
-**Ankit Singh**: [@mr-ankit-singh](https://github.com/mr-ankit-singh)
+| Feature | Description |
+|---|---|
+| 📘 **Concept-first** | Every file starts with a clear definition before diving into code |
+| 🗣️ **Hinglish explanations** | Concepts explained in simple Hindi + English, easy to remember |
+| 🎯 **Interview-ready** | Important questions & tricky points highlighted in every topic |
+| 🧱 **Structured** | Numbered files (01 → 38) follow the learning order |
+| 💻 **Runnable code** | Pure Python standard library — no `pip install` needed |
 
-⭐ Agar ye notes helpful lage, to repo ko **star** zaroor karein!
+---
+
+## 🚀 How to Use
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/mr-ankit-singh/Python-Tutorial.git
+   cd Python-Tutorial
+   ```
+
+2. **Run any file** (Python 3.10+ recommended)
+   ```bash
+   python 02_String.py
+   ```
+   Or select a block in VS Code and press `Shift + Enter` to run it in the terminal.
+
+3. **Follow the numbering** (01 → 38) for a structured learning path, or jump directly to the topic you want to revise.
+
+---
+
+## 🧭 Recommended Learning Path
+
+```
+01_Introduction → 02_String → 03_Functions → 04_List → 05_Tuple → 06_Set → 07_Dictionary
+     ↓                                                         (core data types)
+08_ExceptionHandling → 09_FileHandling
+     ↓                                                         (writing safe programs)
+10_Math → 11_Random → 12_Pathlib → 13_Collections → 14_Heapq → 15_Queue → 16_Bisect
+     ↓
+17_Itertools → 18_Functools → 19_Operator → 20_Regex → 21_Dataclasses
+     ↓                                                         (standard library power)
+22_GeneratorsIterators → 23_Decorators → 24_ContextManagers → 25_TypeHints
+     ↓
+26_MultithreadingMultiprocessing → 27_AsyncAwait
+     ↓                                                         (advanced Python)
+28_Array → 29_LinkedList → 30_Stack → 31_Queue → 32_RecursionBacktracking
+     ↓
+33_Sorting → 34_Hashing → 35_Trees → 36_Graphs → 37_Heap → 38_BitManipulation
+                                                               (DSA in Python)
+```
+
+> Why is Sorting after Recursion? Merge Sort and Quick Sort are recursive —
+> you need recursion (file 32) first to understand them properly.
+
+---
+
+## 🏷️ Tech Stack
+
+![Python](https://img.shields.io/badge/-Python%203-3776AB?style=flat-square&logo=python&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## 🔗 Related Repositories
+
+| Repo | Description |
+|---|---|
+| 🏛️ [Python-Design-Patterns](https://github.com/mr-ankit-singh/Python-Design-Patterns) | OOP, SOLID, GRASP & 35+ design patterns in Python |
+| 🧩 [Python-OOPs](https://github.com/mr-ankit-singh/Python-OOPs) | Object-Oriented Programming in Python |
+
+---
+
+## 🤝 Contributing
+
+Found a typo, mistake, or want to add a missing topic? Feel free to open an **Issue** or submit a **Pull Request** — contributions are always welcome!
+
+---
+
+## ⭐ Support
+
+If these notes helped you learn or revise Python, consider giving this repo a **⭐ star** — it motivates further improvements and helps others discover it too.
+
+---
+
+<div align="center">
+
+### 📚 Made with dedication while mastering Python from the ground up.
+
+**Happy Learning! 🚀**
+
+</div>
