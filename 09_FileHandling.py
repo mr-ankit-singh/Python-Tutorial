@@ -226,55 +226,39 @@ with open("data.txt", "w") as file:
 
 
 # 15. writelines() Method
-#
 # writelines() strings ke iterable ko file me write karta hai.
-#
-# Example:
-#
-# lines = ["Python\n", "JavaScript\n", "React\n"]
-#
-# with open("skills.txt", "w") as file:
-#     file.writelines(lines)
-#
+
+lines = ["Python\n", "JavaScript\n", "React\n"]
+
+with open("skills.txt", "w") as file:
+    file.writelines(lines)
+
 # Important:
 # writelines() automatically newline add nahi karta.
 
 
 # 16. close() Method
-#
 # close() file ko close karne ke liye use hota hai.
-#
 # Syntax:
-#
 # file.close()
-#
-# Example:
-#
-# file = open("data.txt", "r")
-# data = file.read()
-# print(data)
-# file.close()
+
+file = open("data.txt", "r")
+data = file.read()
+print(data)
+file.close()
 
 
 # 17. with Statement
-#
 # Python me file handle karne ka recommended way "with" statement hai.
-#
 # Syntax:
-#
 # with open("data.txt", "r") as file:
 #     data = file.read()
-#
 # with block complete hone ke baad file automatically close ho jati hai.
-#
-# Example:
-#
-# with open("data.txt", "r", encoding="utf-8") as file:
-#     print(file.read())
 
+with open("data.txt", "r", encoding="utf-8") as file:
+    print(file.read())
 
 # with Statement ke Advantages
-#
 # 1. File automatically close hoti hai.
 # 2. Code clean aur readable hota hai.
 # 3. Resource management better hota hai.
@@ -282,82 +266,60 @@ with open("data.txt", "w") as file:
 
 
 # 18. File Pointer / Cursor
-#
 # File ke andar current position ko file pointer/cursor kaha ja sakta hai.
-#
-# Example:
-#
-# with open("data.txt", "r") as file:
-#     print(file.read(5))
-#     print(file.read(5))
-#
+
+with open("data.txt", "r") as file:
+    print(file.read(5))
+    print(file.read(5))
+
 # Second read current pointer position se continue karega.
 
 
 # 19. tell() Method
-#
 # tell() current file pointer position return karta hai.
-#
-# Example:
-#
-# with open("data.txt", "r") as file:
-#     print(file.tell())
-#     file.read(5)
-#     print(file.tell())
+
+with open("data.txt", "r") as file:
+    print(file.tell())
+    file.read(5)
+    print(file.tell())
 
 
 # 20. seek() Method
-#
 # seek() file pointer ko specified position par move karta hai.
-#
 # Syntax:
-#
 # file.seek(position)
-#
-# Example:
-#
-# with open("data.txt", "r") as file:
-#     print(file.read(5))
-#     file.seek(0)
-#     print(file.read(5))
-#
+
+with open("data.txt", "r") as file:
+    print(file.read(5))
+    file.seek(0)
+    print(file.read(5))
 # seek(0) pointer ko beginning par le jata hai.
 
 
 # 21. File Encoding
-#
 # Encoding characters ko bytes me represent karne ka method hai.
-#
 # Text files ke saath encoding specify karna useful hai.
-#
-# Example:
-#
-# with open("data.txt", "r", encoding="utf-8") as file:
-#     data = file.read()
+
+with open("data.txt", "r", encoding="utf-8") as file:
+    data = file.read()
 
 
 # 22. File Handling with for Loop
-#
 # File object iterable hota hai.
-#
-# Example:
-#
-# with open("data.txt", "r") as file:
-#     for line in file:
-#         print(line, end="")
-#
+
+with open("data.txt", "r") as file:
+    for line in file:
+        print(line, end="")
+
 # Large files ke liye line-by-line processing useful ho sakti hai.
 
 
 # 23. strip() with File Lines
-#
 # File lines ke end me "\n" ho sakta hai.
-#
-# Example:
-#
-# with open("data.txt", "r") as file:
-#     for line in file:
-#         print(line.strip())
+
+with open("data.txt", "r") as file:
+    for line in file:
+        print(line.strip())
 
 
 # 24. File Attributes

@@ -210,26 +210,44 @@ print(groups)
 #  Important deque methods / properties
 # ============================================================
 '''
-  append(x)        -> Add x to RIGHT
-  appendleft(x)    -> Add x to LEFT
-  extend(iter)     -> Add multiple elements to RIGHT
-  extendleft(iter) -> Add multiple elements to LEFT
-  pop()            -> Remove from RIGHT
-  popleft()        -> Remove from LEFT
-  insert(i, x)     -> Insert x at index i
-  copy()           -> Create a shallow copy
-  remove(x)        -> Remove first occurrence of x
-  clear()          -> Remove all elements
-  count(x)         -> Count occurrences of x
-  index(x)         -> Find first index of x
-  rotate(n)        -> Rotate RIGHT if n is positive
-  rotate(-n)       -> Rotate LEFT
-  reverse()        -> Reverse deque in-place
-  maxlen           -> Maximum size of deque
-  len(deque)       -> Number of elements
-  x in deque       -> Check whether x exists
-  deque[i]         -> Access element by index
-  deque[i] = x     -> Update element
+  Naming used below:
+    dq       -> deque object            e.g. dq = deque([10, 20, 30])
+    val      -> koi ek value/element    e.g. 40
+    idx      -> index (position)        e.g. 0, 1, 2 ...
+    iterable -> list/tuple/string etc.  e.g. [40, 50]
+    steps    -> kitni positions rotate karna hai
+
+  ---------------- ADD ----------------
+  dq.append(val)          -> val ko RIGHT end pe add karo
+  dq.appendleft(val)      -> val ko LEFT end pe add karo
+  dq.extend(iterable)     -> iterable ke saare elements RIGHT end pe add karo
+  dq.extendleft(iterable) -> iterable ke saare elements LEFT end pe add karo
+  dq.insert(idx, val)     -> idx position pe val insert karo
+
+  --------------- REMOVE ---------------
+  dq.pop()                -> RIGHT end se element remove karke return karo
+  dq.popleft()            -> LEFT end se element remove karke return karo
+  dq.remove(val)          -> val ki FIRST occurrence remove karo (na mile to ValueError)
+  dq.clear()              -> saare elements remove karo
+
+  --------------- SEARCH ---------------
+  dq.count(val)           -> val kitni baar aaya hai
+  dq.index(val)           -> val ka FIRST idx batao (na mile to ValueError)
+  val in dq               -> True agar val deque me hai
+
+  --------------- ACCESS ---------------
+  dq[idx]                 -> idx position ki value lo
+  dq[idx] = val           -> idx position ki value update karo
+  len(dq)                 -> total elements kitne hain
+
+  --------------- REORDER --------------
+  dq.rotate(steps)        -> steps positions RIGHT rotate (steps positive)
+  dq.rotate(-steps)       -> steps positions LEFT rotate  (steps negative)
+  dq.reverse()            -> deque ko in-place ulta karo
+
+  ---------------- OTHER ---------------
+  dq.copy()               -> shallow copy banao
+  dq.maxlen               -> deque ka maximum size (deque(iterable, maxlen=3))
 '''
 
 from collections import deque

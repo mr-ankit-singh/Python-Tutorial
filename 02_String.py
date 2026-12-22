@@ -72,44 +72,35 @@ print(chr(97))  # a
 
 
 
-# String (Deep Dive with Examples for Every Property & Method)
-
-
 # ============================================================
 # Python String Properties (with Examples)
 # ============================================================
 
 # 1. Immutable → Directly change nahi kar sakte
-
 text = "Hello"
-# text[0] = "J"   
-# # Ye ERROR dega: TypeError: 'str' object does not support item assignment
+# text[0] = "J"   -> TypeError: 'str' object does not support item assignment
 
 new_text = "J" + text[1:]   # Naya string banana padta hai
 print(new_text)   # Output: Jello
 
 
 # 2. Indexed → Index 0 se start hota hai
-
 text = "Python"
 print(text[0])   # Output: P
 print(text[3])   # Output: h
 
 
 # 3. Ordered → Characters ka order maintain hota hai
-
 text = "abc"
 print(text)   # Output: abc (order hamesha same rahega - abc, kabhi cba nahi hoga khud se)
 
 
 # 4. Sequence → Characters ki sequence hoti hai
-
 text = "Data"
 print(list(text))   # Output: ['D', 'a', 't', 'a'] (sequence me convert kar sakte hain)
 
 
 # 5. Slicing → text[0:3]
-
 text = "Programming"
 print(text[0:3])    # Output: Pro
 print(text[3:6])    # Output: gra
@@ -119,7 +110,6 @@ print(text[::2])    # Output: Pormig (step 2 - har doosra character)
 
 
 # 6. Negative Index → text[-1]
-
 text = "Python"
 print(text[-1])    # Output: n (last character)
 print(text[-2])    # Output: o (second last)
@@ -127,7 +117,6 @@ print(text[-3:])   # Output: hon (last 3 characters)
 
 
 # 7. Iterable → for loop use kar sakte hain
-
 text = "Hi"
 for char in text:
     print(char)
@@ -137,7 +126,6 @@ for char in text:
 
 
 # 8. Duplicates → Same character multiple times ho sakta hai
-
 text = "banana"
 print(text.count("a"))   # Output: 3 (a teen baar aaya hai, duplicates allowed hain)
 
@@ -238,7 +226,7 @@ print(text.index("XYZ"))    # ERROR dega: ValueError (find() ki tarah -1 nahi de
 # str.rindex(sub,start,end) → Find index of last occurrence of substring
 text = "Hello World, Hello Python"
 print(text.rindex("Hello"))       # Output: 13
-# print(text.rindex("XYZ"))       # Ye bhi ERROR dega: ValueError
+print(text.rindex("XYZ"))         # Ye bhi ERROR dega: ValueError
 
 
 # str.count(sub,start,end) → Count occurrences of substring

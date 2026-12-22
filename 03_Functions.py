@@ -104,8 +104,8 @@ print(round(10.1234, 2))
 # sorted() -> Return sorted list
 
 numbers = [5, 2, 8, 1, 3]
-print(sorted(numbers))
-print(sorted(numbers[1:4]))
+print(sorted(numbers))          # [1, 2, 3, 5, 8] 
+print(sorted(numbers[1:4]))     # [1, 2, 8]
 
 
 # enumerate() -> Return index + value
